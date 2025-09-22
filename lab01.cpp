@@ -17,6 +17,8 @@ int main()
 
 	// output ID line
 	cout << ID;
+	// add fist ***
+	cout << ID;
 	
 	// read an unknown # of units from standard input_iterator
 	while(cin >> num)
